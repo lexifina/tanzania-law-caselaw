@@ -1,0 +1,29 @@
+# BAHATI ERASTO MWANJA vs THE REPUBLIC
+
+[2026] TZ 000267
+
+THE JUDICIARY OF TANZANIA
+IN THE COURT OF APPEAL OF TANZANIA AT MBEYA
+( CORAM: HON. KAIRO, J.A,
+ KEREFU, J.A,
+ NANGELA, J.A,
+ )
+CRIMINAL APPEAL NO. 267 OF 2024
+CASE REFERENCE NO. 202412050000116
+BAHATI ERASTO MWANJA .............................. APPELLANT / APPLICANT
+VERSUS
+THE REPUBLIC .............................. RESPONDENT
+ORDER
+KEREFU, JA, KAIRO, JA, NANGELA, JA,
+COURT: The Appeal is lacks merit and is hereby dismissed in its entirety.
+The concurrent findings of the two lower courts are hereby upheld.
+Dated at MBEYA this 26th of February 2026.
+R. KEREFU
+JUSTICE OF APPEAL
+Page. 1
+
+L. KAIRO
+JUSTICE OF APPEAL
+D. J NANGELA
+JUSTICE OF APPEAL
+Page. 2
