@@ -1,0 +1,28 @@
+# bahati stephano mgala vs the republic
+
+[2026] TZ 000419
+
+THE JUDICIARY OF TANZANIA
+IN THE COURT OF APPEAL OF TANZANIA AT MBEYA
+( CORAM: HON. KAIRO, J.A,
+ KEREFU, J.A,
+ NANGELA, J.A,
+ )
+CRIMINAL APPEAL NO. 419 OF 2023
+CASE REFERENCE NO. 20230523000507497
+BAHATI STEPHANO MGALA .............................. APPELLANT / APPLICANT
+VERSUS
+THE REPUBLIC .............................. RESPONDENT
+ORDER
+KEREFU, JA, KAIRO, JA, NANGELA, JA,
+COURT: The appeal is devoid of merit and it is hereby dismissed in its entirety
+Dated at MBEYA this 27th of February 2026.
+R. KEREFU
+JUSTICE OF APPEAL
+Page. 1
+
+L. KAIRO
+JUSTICE OF APPEAL
+D. J NANGELA
+JUSTICE OF APPEAL
+Page. 2
