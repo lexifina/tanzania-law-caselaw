@@ -1,0 +1,23 @@
+# Rashid Kizigo vs Charles Gabriel
+
+[2026] TZCA 000178
+
+THE JUDICIARY OF TANZANIA
+IN THE COURT OF APPEAL OF TANZANIA AT DAR ES SALAAM
+( CORAM: HON. KOROSSO, J.A,
+ )
+CIVIL APPEAL NO. 0000178 OF 2025
+CASE REFERENCE NO. 202501270000178
+RASHID KIZIGO .............................. APPELLANT / APPLICANT
+VERSUS
+CHARLES GABRIEL .............................. RESPONDENT
+ORDER
+KOROSSO, JA,
+The appeal is time-barred, and it is hereby struck out.
+Dated at DAR ES SALAAM this 9th of September 2026.
+W. B KOROSSO
+JUSTICE OF APPEAL
+Page. 1
+
+JOSEPH FOVO
+Page. 2
