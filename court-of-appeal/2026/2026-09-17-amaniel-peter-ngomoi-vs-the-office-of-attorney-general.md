@@ -1,0 +1,24 @@
+# AMANIEL PETER NGOMOI vs The Office of Attorney General
+
+[2026] TZCA 000156
+
+THE JUDICIARY OF TANZANIA
+IN THE COURT OF APPEAL OF TANZANIA AT DAR ES SALAAM
+( CORAM: HON. KAGOMBA, J.A,
+ )
+CIVIL APPLICATION NO. 0000156 OF 2025
+CASE REFERENCE NO. 202501230000156
+AMANIEL PETER NGOMOI .............................. APPELLANT / APPLICANT
+VERSUS
+THE OFFICE OF ATTORNEY GENERAL .............................. RESPONDENT
+ORDER
+KAGOMBA, JA,
+The application is marked withdrawn under Rule 58(3) of the Court of Appeal Rules. No
+order as to costs.
+Dated at DAR ES SALAAM this 17th of September 2026.
+A. S KAGOMBA
+JUSTICE OF APPEAL
+Page. 1
+
+AGATHA CHUGULU
+Page. 2
