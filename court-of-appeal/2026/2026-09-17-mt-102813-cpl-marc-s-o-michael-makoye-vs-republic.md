@@ -1,0 +1,30 @@
+# MT 102813 CPL MARC S/O MICHAEL MAKOYE vs Republic
+
+[2026] TZCA 7801267
+
+THE JUDICIARY OF TANZANIA
+IN THE COURT OF APPEAL OF TANZANIA AT DODOMA
+( CORAM: HON. FIKIRINI, J.A,
+ MGEYEKWA, J.A,
+ MASARA, J.A,
+ )
+CRIMINAL APPEAL NO. 7801267 OF 2025
+CASE REFERENCE NO. 202511057801267
+MT 102813 CPL MARC S/O MICHAEL MAKOYE .............................. APPELLANT /
+APPLICANT
+VERSUS
+REPUBLIC .............................. RESPONDENT
+ORDER
+FIKIRINI, JA, MASARA, JA, MGEYEKWA, JA,
+The Appeal is allowerd. The conviction is quashed the death  sentence is set aside. The
+appellant be released forthwith unless he is otherwise lawfully held.
+Dated at DODOMA this 17th of September 2026.
+P. FIKIRINI
+JUSTICE OF APPEAL
+Page. 1
+
+Y. B MASARA
+JUSTICE OF APPEAL
+A. Z MGEYEKWA
+JUSTICE OF APPEAL
+Page. 2
