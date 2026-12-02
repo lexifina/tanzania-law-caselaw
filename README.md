@@ -1,4 +1,4 @@
-# Tanzania: case law (private)
+# Tanzania: case law
 
 Judgments of the courts of Tanzania, one Markdown file per judgment under `<court>/<year>/`, one commit per judgment dated noon Africa/Dar_es_Salaam on the day of judgment.
 
